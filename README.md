@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/hardik406/Leetcode-problem/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/hardik406/Leetcode-problem/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/hardik406/Leetcode-problem/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/hardik406/Leetcode-problem/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/hardik406/Leetcode-problem/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hardik406/Leetcode-problem/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
