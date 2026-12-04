@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/hardik406/Leetcode-problem/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/hardik406/Leetcode-problem/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/hardik406/Leetcode-problem/tree/master/0424-longest-repeating-character-replacement) |
+| [0516-longest-palindromic-subsequence](https://github.com/hardik406/Leetcode-problem/tree/master/0516-longest-palindromic-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/hardik406/Leetcode-problem/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0678-valid-parenthesis-string](https://github.com/hardik406/Leetcode-problem/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/hardik406/Leetcode-problem/tree/master/0856-score-of-parentheses) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/hardik406/Leetcode-problem/tree/master/0338-counting-bits) |
+| [0516-longest-palindromic-subsequence](https://github.com/hardik406/Leetcode-problem/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/hardik406/Leetcode-problem/tree/master/0678-valid-parenthesis-string) |
 | [0931-minimum-falling-path-sum](https://github.com/hardik406/Leetcode-problem/tree/master/0931-minimum-falling-path-sum) |
 | [1143-longest-common-subsequence](https://github.com/hardik406/Leetcode-problem/tree/master/1143-longest-common-subsequence) |
