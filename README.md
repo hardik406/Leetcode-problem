@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/hardik406/Leetcode-problem/tree/master/0120-triangle) |
 | [0135-candy](https://github.com/hardik406/Leetcode-problem/tree/master/0135-candy) |
+| [0152-maximum-product-subarray](https://github.com/hardik406/Leetcode-problem/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/hardik406/Leetcode-problem/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/hardik406/Leetcode-problem/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0213-house-robber-ii) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/hardik406/Leetcode-problem/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/hardik406/Leetcode-problem/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/hardik406/Leetcode-problem/tree/master/0120-triangle) |
+| [0152-maximum-product-subarray](https://github.com/hardik406/Leetcode-problem/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/hardik406/Leetcode-problem/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0264-ugly-number-ii) |
