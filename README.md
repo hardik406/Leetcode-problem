@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/hardik406/Leetcode-problem/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/hardik406/Leetcode-problem/tree/master/0022-generate-parentheses) |
 | [0067-add-binary](https://github.com/hardik406/Leetcode-problem/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/hardik406/Leetcode-problem/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/hardik406/Leetcode-problem/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/hardik406/Leetcode-problem/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/hardik406/Leetcode-problem/tree/master/0125-valid-palindrome) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/hardik406/Leetcode-problem/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/hardik406/Leetcode-problem/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/hardik406/Leetcode-problem/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/hardik406/Leetcode-problem/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/hardik406/Leetcode-problem/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/hardik406/Leetcode-problem/tree/master/0198-house-robber) |
