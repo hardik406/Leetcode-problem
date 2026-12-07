@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/hardik406/Leetcode-problem/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/hardik406/Leetcode-problem/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/hardik406/Leetcode-problem/tree/master/0860-lemonade-change) |
+| [0867-transpose-matrix](https://github.com/hardik406/Leetcode-problem/tree/master/0867-transpose-matrix) |
 | [0930-binary-subarrays-with-sum](https://github.com/hardik406/Leetcode-problem/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/hardik406/Leetcode-problem/tree/master/0931-minimum-falling-path-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/hardik406/Leetcode-problem/tree/master/0992-subarrays-with-k-different-integers) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/hardik406/Leetcode-problem/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/hardik406/Leetcode-problem/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/hardik406/Leetcode-problem/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/hardik406/Leetcode-problem/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/hardik406/Leetcode-problem/tree/master/1260-shift-2d-grid) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/hardik406/Leetcode-problem/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/hardik406/Leetcode-problem/tree/master/2073-time-needed-to-buy-tickets) |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/hardik406/Leetcode-problem/tree/master/0063-unique-paths-ii) |
 | [0733-flood-fill](https://github.com/hardik406/Leetcode-problem/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/hardik406/Leetcode-problem/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/hardik406/Leetcode-problem/tree/master/0867-transpose-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/hardik406/Leetcode-problem/tree/master/0931-minimum-falling-path-sum) |
 | [1260-shift-2d-grid](https://github.com/hardik406/Leetcode-problem/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/hardik406/Leetcode-problem/tree/master/1267-count-servers-that-communicate) |
